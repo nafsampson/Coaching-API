@@ -5,7 +5,7 @@
 
 FormUp API is an ASP.NET Core backend for managing coaches, teams, players, training sessions and matches. It provides authenticated access to coaching data, supports retry-safe creation for mobile synchronisation and delivers scheduled match reminders through Firebase Cloud Messaging.
 
-The repo [Coaching-Android-App](https://github.com/nafsampson/Coaching-Android-App) contains the mobile application, including the coaching interface, offline storage, tactical lineup editor and PDF exports.
+The repo [Coaching-and-Match-Analysis-Android-App](https://github.com/nafsampson/Coaching-and-Match-Analysis-Android-App) contains the mobile application, including the coaching interface, offline storage, tactical lineup editor and PDF exports.
 
 ## Features
 
